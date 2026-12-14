@@ -1,14 +1,19 @@
-﻿# 17 utilidades para Windows
+![17 utilidades para Windows x64](docs/portada.png)
 
-Herramientas independientes para organizar archivos, capturar texto de la pantalla, gestionar ventanas y controlar el sonido de cada aplicación.
+**[Descargar las 17 utilidades en ZIP](https://github.com/fuskio64/utilidades-windows/releases/latest/download/Utilidades-Windows-x64.zip)** · [Catálogo](#catálogo) · [Licencia](LICENSE) · [Web del autor](https://eugenioms.com/)
 
-**[Descargar las 17 utilidades para Windows x64](https://github.com/fuskio64/utilidades-windows/releases/latest/download/Utilidades-Windows-x64.zip)**
+¿Quién tiene abierto ese archivo que Windows no te deja mover? ¿Cómo copiar el texto de una imagen o silenciar solo una aplicación? Cada utilidad resuelve una tarea y funciona por separado.
 
-Extrae el ZIP y abre el ejecutable que quieras usar. La guía incluida se puede consultar sin conexión. Los ejecutables no tienen firma digital.
+Extrae el ZIP y abre el programa que necesites. Encontrarás una guía en HTML que puedes consultar sin conexión. Los ejecutables no tienen firma digital.
 
-Windows x64 desktop tools. [Download the ZIP](https://github.com/fuskio64/utilidades-windows/releases/latest/download/Utilidades-Windows-x64.zip), extract it and run the tool you need. The binaries are unsigned.
+<p align="center">
+  <img src="docs/Ordenar%20archivos.png" width="65%" alt="Ordenar archivos con vista previa y opción de deshacer">
+  <img src="docs/Temporizador.png" width="30%" alt="Temporizador con una cuenta atrás de cinco minutos">
+</p>
 
-## Qué hace cada programa
+**English** · [Download for Windows x64](https://github.com/fuskio64/utilidades-windows/releases/latest/download/Utilidades-Windows-x64.zip), extract the archive and run any of the 17 standalone tools. The executables are unsigned.
+
+## Catálogo
 
 | Ejecutable | Función |
 | --- | --- |
@@ -32,6 +37,10 @@ Windows x64 desktop tools. [Download the ZIP](https://github.com/fuskio64/utilid
 
 ## Compilar desde el código fuente
 
-En Windows x64, abre Windows PowerShell de 64 bits en la carpeta del proyecto y ejecuta ` .\build.ps1 `. El script usa el compilador de .NET Framework 4 y los metadatos de Windows para el reconocimiento de texto. Genera los ejecutables en `bin`.
+En Windows x64, abre Windows PowerShell de 64 bits en la carpeta del proyecto y ejecuta `.\build.ps1`. El script usa el compilador de .NET Framework 4 y los metadatos de Windows para el reconocimiento de texto. Genera los ejecutables en `bin`.
 
-[Web del autor](https://eugenioms.com/) · [Invítame a un café](https://buymeacoffee.com/eugecomic)
+## Licencia y apoyo
+
+La [licencia 0BSD](LICENSE) cubre el código, los iconos y los ejecutables de las 17 utilidades, incluida la versión 1.0.0. Puedes usarlos, copiarlos, modificarlos, distribuirlos y venderlos sin obligación de atribución. Se ofrecen sin garantía.
+
+Si te ahorran tiempo y quieres apoyar el proyecto, puedes [invitarme a un café](https://buymeacoffee.com/eugecomic). La aportación es voluntaria.
