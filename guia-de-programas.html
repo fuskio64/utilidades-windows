@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Utilidades para Windows</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f5e6c9; color: #171912; font: 1.0625rem/1.55 Georgia, serif; }
+    main { width: min(92%, 72rem); margin: 0 auto; padding: 3rem 0 4rem; }
+    h1 { margin: 0; font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.02; letter-spacing: -.045em; }
+    h2 { font-size: 1.65rem; margin: 0 0 1rem; padding-bottom: .4rem; border-bottom: 1px solid #88785d; }
+    h3 { margin: 0 0 .35rem; font-size: 1.24rem; line-height: 1.25; }
+    p { margin: .55rem 0 0; }
+    nav { display: flex; flex-wrap: wrap; gap: .45rem 1rem; padding: 1rem 0; border-bottom: 2px solid #171912; }
+    h1 { text-decoration: underline #efb62d .15em; text-underline-offset: .06em; text-decoration-skip-ink: none; }
+    a { color: #86212b; text-underline-offset: .22em; }
+    a:focus-visible { outline: 2px solid #86212b; outline-offset: 4px; }
+    section { margin-top: 2.25rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr)); gap: .85rem; }
+    article { padding: 1rem; background: #fff6e2; border: 1px solid #b4a183; }
+    .file { font: .84rem/1.4 Consolas, monospace; overflow-wrap: anywhere; color: #554833; }
+    .keys { font-size: .92rem; color: #13545d; }
+    @media print { body, article { background: white; } main { width: 100%; padding: 0; } article { break-inside: avoid; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Utilidades para Windows</h1>
+  <p>Qué hace cada programa de la carpeta Utilidades y qué archivo debes abrir.</p>
+  <nav aria-label="Categorías">
+    <a href="#grupo-1">Archivos</a>
+    <a href="#grupo-2">Pantalla y presentaciones</a>
+    <a href="#grupo-3">Tiempo y escritorio</a>
+    <a href="#grupo-4">Audio y controles</a>
+  </nav>
+  <section id="grupo-1">
+    <h2>Archivos</h2>
+    <div class="grid">
+      <article>
+        <h3>Ordenar archivos</h3>
+        <code class="file">Ordenar archivos.exe</code>
+        <p>Ordena los archivos de una carpeta en subcarpetas por tipo. Puedes revisar qué se moverá antes de aplicar los cambios y deshacer la última organización.</p>
+      </article>
+      <article>
+        <h3>Carpeta Temporal</h3>
+        <code class="file">CarpetaTemporal.exe</code>
+        <p>Crea una carpeta temporal en el Escritorio. Con Examinar puedes crearla en otra ubicación para esa sesión. Puedes vaciar la carpeta activa, vaciar la del Escritorio al iniciar Windows o eliminar la activa al cerrar el programa, previa confirmación.</p>
+      </article>
+      <article>
+        <h3>¿Quién usa este archivo?</h3>
+        <code class="file">QueUsaEsteArchivo.exe</code>
+        <p>Elige o arrastra un archivo para ver qué procesos lo tienen abierto. Resulta práctico cuando Windows te impide moverlo o borrarlo.</p>
+      </article>
+    </div>
+  </section>
+  <section id="grupo-2">
+    <h2>Pantalla y presentaciones</h2>
+    <div class="grid">
+      <article>
+        <h3>Modo presentación</h3>
+        <code class="file">Modo presentación.exe</code>
+        <p>Prepara el escritorio para presentar. Puedes ocultar iconos, silenciar avisos o audio, minimizar ventanas y usar un fondo gris o una imagen propia. Para recuperar el estado anterior, elige Restaurar todo desde el icono junto al reloj de Windows.</p>
+      </article>
+      <article>
+        <h3>Censurar zona</h3>
+        <code class="file">CensurarZona.exe</code>
+        <p>Pixela zonas de la pantalla antes de capturarla. El programa trabaja en la pantalla donde está el ratón y permite copiar o guardar el resultado.</p>
+        <p class="keys">Ctrl + Alt + C</p>
+      </article>
+      <article>
+        <h3>Fijar ventana</h3>
+        <code class="file">FijarVentana.exe</code>
+        <p>Mantiene la ventana activa por encima de las demás. Pulsa el mismo atajo para desfijarla.</p>
+        <p class="keys">Ctrl + Alt + T</p>
+      </article>
+      <article>
+        <h3>Cuentagotas</h3>
+        <code class="file">Cuentagotas.exe</code>
+        <p>Captura el color de cualquier punto de la pantalla y copia su código HEX. También muestra el valor RGB y los colores recientes.</p>
+        <p class="keys">Ctrl + Alt + P</p>
+      </article>
+      <article>
+        <h3>Pizarra</h3>
+        <code class="file">Pizarra.exe</code>
+        <p>Dibuja en pizarras flotantes y ajusta el color, el grosor y la opacidad. Puedes abrir imágenes y guardar el dibujo como PNG, incluido con fondo transparente.</p>
+      </article>
+      <article>
+        <h3>Copiar texto de pantalla</h3>
+        <code class="file">Copiar texto de pantalla.exe</code>
+        <p>Selecciona un recuadro de la pantalla y usa el reconocimiento de texto de Windows para copiar lo que aparece al portapapeles.</p>
+        <p class="keys">Ctrl + Alt + G</p>
+      </article>
+    </div>
+  </section>
+  <section id="grupo-3">
+    <h2>Tiempo y escritorio</h2>
+    <div class="grid">
+      <article>
+        <h3>Temporizador</h3>
+        <code class="file">Temporizador.exe</code>
+        <p>Reúne una cuenta atrás y un cronómetro con vueltas en una ventana flotante. Puedes elegir una duración rápida o introducir la tuya.</p>
+      </article>
+      <article>
+        <h3>Descansos</h3>
+        <code class="file">Descansos.exe</code>
+        <p>Te recuerda que hagas una pausa para descansar la vista o la espalda. Desde el icono junto al reloj puedes personalizar el intervalo y el mensaje, probar el aviso o pausar los recordatorios.</p>
+      </article>
+      <article>
+        <h3>Cafeína</h3>
+        <code class="file">Cafeina.exe</code>
+        <p>Mantiene activa la pantalla mientras está encendida la utilidad. Actívala y desactívala desde el icono junto al reloj.</p>
+      </article>
+      <article>
+        <h3>Apagado programado</h3>
+        <code class="file">ApagadoProgramado.exe</code>
+        <p>Programa el apagado o el reinicio del ordenador con un plazo fijo o personalizado. Muestra la cuenta atrás y te permite cancelarla.</p>
+      </article>
+      <article>
+        <h3>Post-its</h3>
+        <code class="file">PostIts.exe</code>
+        <p>Pega notas en el escritorio. Las notas usan ocho tonos pastel y conservan su texto, color y posición al salir del programa. Cada nota tiene menús de Archivo y Edición. Haz clic derecho sobre ella para guardar, cambiar el color o cerrarla y borrarla previa confirmación.</p>
+      </article>
+    </div>
+  </section>
+  <section id="grupo-4">
+    <h2>Audio y controles</h2>
+    <div class="grid">
+      <article>
+        <h3>Silenciar una aplicación</h3>
+        <code class="file">SilenciarApp.exe</code>
+        <p>Silencia o reactiva una aplicación sin cambiar el volumen general. En la lista aparecen las aplicaciones que han reproducido sonido recientemente.</p>
+      </article>
+      <article>
+        <h3>Desactivar teclado o ratón</h3>
+        <code class="file">Desactivar teclado o ratón.exe</code>
+        <p>Desactiva temporalmente el teclado o el ratón desde la ventana o el icono junto al reloj. Puedes desactivar uno cada vez. Al pausar el ratón, aparece un aviso con el atajo para reactivarlo.</p>
+        <p class="keys">Reactivar teclado: Ctrl + Alt + Mayús + Q. Reactivar ratón: usa el atajo que aparece en el aviso.</p>
+      </article>
+      <article>
+        <h3>Remapeador de teclas</h3>
+        <code class="file">RemapeadorTeclas.exe</code>
+        <p>Configura una tecla para que envíe otra o una secuencia de varias. Las asignaciones se guardan y se aplican al abrir el programa. Puedes activarlo al iniciar Windows.</p>
+      </article>
+    </div>
+  </section>
+</main>
+</body>
+</html>
